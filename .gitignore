@@ -8,5 +8,9 @@ IMG_2047.JPG
 # the site serves and what gets committed.
 photography/originals/
 
+# Resume — carries a phone number, and anything committed here is published
+# by GitHub Pages.
+MIT_NathanKim.pdf
+
 .DS_Store
 __pycache__/
